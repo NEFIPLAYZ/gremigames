@@ -1,0 +1,18 @@
+# GREMI GAMES
+
+> GREMI GAMES is a gaming and web-app discovery website.
+
+## Website
+- Homepage: https://gremigames.pages.dev/
+- Games catalogue data: https://raw.githubusercontent.com/Nefiplayz/game/main/games.json
+- Sitemap: https://gremigames.pages.dev/sitemap.xml
+
+## What visitors can do
+- Browse web games, apps, and games by category.
+- Search the catalogue.
+- Save favorite items on their device.
+- Continue the last game they opened on the same device.
+- Open supported games and web experiences in the site's player.
+
+## Content accuracy
+The live catalogue is the source of truth for current item names, descriptions, images, categories, and links. Catalogue entries may change over time.
